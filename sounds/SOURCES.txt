@@ -1,0 +1,36 @@
+The game uses clips cut from only four of these recordings: zucchini3_bsb2070 (knocks.wav), fruit_impact_209012 (thud.wav),
+lettuce_125521 (slide.wav) and strawberries_117603 (room.wav). They were baked by tools/prepare-sounds.mjs.
+Original source notes from the video project follow.
+
+CURRENT TRACK (previz v5) USES ONLY: zucchini3_bsb2070 (knife on board), fruit_impact_209012 (fruit landing),
+lettuce_125521 (slide-out), strawberries_117603 (quiet room tone). The rest were used in earlier versions.
+
+Sounds used in ASMR_Fruit_Cutting. All free for commercial use; no credit required.
+Licenses read on each sound's own page on 2026-12-29.
+
+zucchini3_bsb2070.mp3      "Cutting board, zucchini 3", BigSoundBank #2070 - CC0 / public-domain equivalent
+                           https://bigsoundbank.com/cutting-board-zucchini-3-s2070.html
+lemon_orange_703058.mp3    "Cutting Lemon Or Orange" by IENBA - CC0 1.0
+                           https://freesound.org/people/IENBA/sounds/703058/
+slicing_fruit_807394.mp3   "Food - Slicing a fruit" by Vrymaa - CC0 1.0
+                           https://freesound.org/people/Vrymaa/sounds/807394/
+strawberries_117603.mp3    "cutting strawberries.WAV" by mefrancis13 - CC0 1.0
+                           https://freesound.org/people/mefrancis13/sounds/117603/
+lettuce_125521.mp3         "chopping-lettuce.wav" by krissyeliot - CC0 1.0
+                           https://freesound.org/people/krissyeliot/sounds/125521/
+vegetables2_572434.mp3     "VEGETABLES CUTTING - 2" by SamuelGremaud - CC0 1.0
+                           https://freesound.org/people/SamuelGremaud/sounds/572434/
+fruit_impact_209012.mp3    "Fruit Impact 1" by OwlStorm - CC0 1.0
+                           https://freesound.org/people/OwlStorm/sounds/209012/
+
+lemon_squeeze_91915.mp3    "Lemon,Juicy,Squeeze,Fruit.wav" by Filipe Chagas - CC0 1.0
+                           https://freesound.org/people/Filipe%20Chagas/sounds/91915/
+wmelon_squelch5_159668.mp3 "Watermelon_Squelch5.wav" by lolamadeus - CC0 1.0
+                           https://freesound.org/people/lolamadeus/sounds/159668/
+wmelon_squelch4_159669.mp3 "Watermelon_Squelch4.wav" by lolamadeus - CC0 1.0
+                           https://freesound.org/people/lolamadeus/sounds/159669/
+flesh_637470.mp3           "cutting slicing flesh with knife.flac" by kyles - CC0 1.0
+                           https://freesound.org/people/kyles/sounds/637470/
+
+vegetables2_572434.mp3 was used in previz v3 only.
+Freesound files are the site's high-quality MP3 previews (originals need a login).
