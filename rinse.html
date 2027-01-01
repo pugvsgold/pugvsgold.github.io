@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#dcf3b6" />
+    <meta name="description" content="A calm rug washing game. Hose, scrub and squeegee four muddy rugs clean." />
+    <title>Rinse: ASMR rug washing</title>
+    <link rel="preload" href="./assets/bagel-fat-one-kWt3xej3.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./assets/figtree-BotCrtXF.woff2" as="font" type="font/woff2" crossorigin />
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7753611852268114"
+         crossorigin="anonymous"></script>
+    <script type="module" crossorigin src="./assets/rinse-C_v9jfAw.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/shell-Di7-7mwl.js">
+    <link rel="stylesheet" crossorigin href="./assets/shell-B_PU5HQN.css">
+    <link rel="stylesheet" crossorigin href="./assets/rinse-BW85e70p.css">
+    <link rel="stylesheet" crossorigin href="./assets/page-L6X7FVJc.css">
+  </head>
+  <body>
+    <header class="bar">
+      <a class="brand" href="./">Lullcade</a>
+      <nav aria-label="Site"><a href="./">Games</a><a href="./about.html">About</a><a href="./privacy.html">Privacy</a></nav>
+    </header>
+    <main id="stage">
+    <canvas id="view" tabindex="0" aria-label="A dirty rug on a patio. Arrow keys move the tool, hold space to use it, 1 to 3 change tools."></canvas>
+    <div id="hud" hidden>
+      <nav id="rugs" class="picks" aria-label="Choose a rug"></nav>
+      <button id="mute" type="button" aria-pressed="false" aria-label="Mute sound">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" /><path class="on" d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a7.8 7.8 0 0 1 0 11" /><path class="off" d="m16 9.5 5 5m0-5-5 5" /></svg>
+      </button>
+      <div id="tools" role="group" aria-label="Tools">
+        <button type="button" data-tool="hose" aria-label="Hose" title="Hose"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5s6 6.3 6 10.7a6 6 0 0 1-12 0C6 9.800 12 3.500 12 3.500z" /></svg></button>
+        <button type="button" data-tool="brush" aria-label="Brush" title="Brush"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.500h16v4H4zM8 9.500c0-5 8-5 8 0M5.500 13.500V19M9.800 13.500V19M14.200 13.500V19M18.500 13.500V19" /></svg></button>
+        <button type="button" data-tool="squeegee" aria-label="Squeegee" title="Squeegee"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.500 5h17v4h-17zM12 9v11.500M5 5V3M19 5V3" /></svg></button>
+      </div>
+      <button id="next" type="button" hidden>Next rug</button>
+      <p id="hint" role="status"></p>
+    </div>
+    <section id="intro">
+      <img src="./games/rinse.webp" alt="" width="1280" height="720" fetchpriority="high" />
+      <h1>Rinse</h1>
+      <p>Four muddy rugs, one sunny afternoon.</p>
+      <button id="start" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15L19.5 12z" /></svg>Play</button>
+    </section>
+    <section id="loading" role="status" hidden>
+      <img src="./games/bubble.svg" alt="" width="240" height="240" />
+      <p>Filling the bucket</p>
+      <i></i>
+    </section>
+    <script>{ const s = document.querySelector('#start'); s.onclick = () => { window.playPressed = true; document.querySelector('#loading').hidden = false; document.querySelector('#intro').classList.add('gone'); dispatchEvent(new Event('play')) } }</script>
+    <button id="full" type="button" aria-pressed="false" aria-label="Play in full screen" title="Full screen">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path class="off" d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5" /><path class="on" d="M9 4v5H4M20 9h-5V4M15 20v-5h5M4 15h5v5" /></svg>
+    </button>
+    </main>
+    <article class="page">
+      <h2 id="how">How to play</h2>
+      <p>Somebody left four good rugs out in the rain, and then walked on them. Each one is under a layer of mud, and your job is to bring it back. There is no timer and no score. A rug is finished when it is clean, and the last few specks sort themselves out.</p>
+      <h3>1. Hose</h3><p>Hold and drag to wash the mud off. Thick patches take a little longer. What is left underneath looks grey and sad, which is normal at this stage.</p>
+      <h3>2. Brush</h3><p>Scrub until the whole rug is covered in foam. The brush only works while it is moving, and it slides over mud without cleaning it, so go back with the hose if you missed a bit.</p>
+      <h3>3. Squeegee</h3><p>Pull the foam away and the colours come out behind the blade. Foam piles up in front, so push it over the edge of the rug instead of leaving it in the middle.</p>
+      <p>The next tool is handed to you when a step is done, and the ring around its button shows how far you have come. You can also swap tools whenever you like.</p>
+      <table>
+        <thead><tr><th scope="col">To do this</th><th scope="col">Mouse</th><th scope="col">Touch</th><th scope="col">Keyboard</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Move the tool</th><td>Move</td><td>Drag</td><td>Arrow keys</td></tr>
+          <tr><th scope="row">Use it</th><td>Hold the button</td><td>Drag</td><td>Hold space</td></tr>
+          <tr><th scope="row">Change tool</th><td>Round buttons</td><td>Round buttons</td><td>1, 2 and 3</td></tr>
+          <tr><th scope="row">Full screen</th><td>Corner button</td><td>Corner button</td><td>F</td></tr>
+        </tbody>
+      </table>
+      <aside class="ad" aria-label="Advertisement"><p>Advertisement</p>
+        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7753611852268114" data-ad-slot="5189070151" data-ad-format="auto" data-full-width-responsive="true"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script></aside>
+
+      <h2>The four rugs</h2>
+      <dl>
+        <dt>Kilim</dt><dd>Stepped diamonds in orange, teal and navy, with a border of triangles. Its strong pattern shows through the mud first.</dd>
+        <dt>Garden</dt><dd>One huge coral flower on dark green, with smaller ones all around it. The dark background makes this the most dramatic one to squeegee.</dd>
+        <dt>Orchard</dt><dd>Oranges, kiwis and watermelon. If they look familiar, you have been <a href="./slice.html">playing Slice</a>.</dd>
+        <dt>Koi pond</dt><dd>Rows of blue waves with two fish hiding underneath the dirt.</dd>
+      </dl>
+      <h2>Satisfying ways to do it</h2>
+      <p>Work in straight rows that overlap slightly, the way you would mow a lawn. With the squeegee, start at one short end and pull in one long stroke. For a slower reveal, clear a small window in the middle first and work outwards.</p>
+      <h2>If something is not right</h2>
+      <h3>The ring has stopped filling</h3><p>There is a patch left somewhere, usually along an edge or in a corner. Go around the border once.</p>
+      <h3>There is no sound</h3><p>Check the speaker button in the corner of the game and, on a phone, the silent switch. The water, brush and squeegee only make a noise while you are using them.</p>
+      <h3>It runs slowly</h3><p>The game lowers its sharpness by itself on slower devices. Closing other heavy tabs helps too.</p>
+      <h2>Read more</h2>
+      <p><a href="./rug-guide.html">Washing a real rug outdoors</a>: which rugs can take it, how to test the colours first, and how to get one properly dry.</p>
+    </article>
+    <footer><a href="./">All games</a><a href="./guide.html">Fruit cutting guide</a><a href="./rug-guide.html">Rug washing guide</a><a href="./making-of.html">How Slice was made</a><a href="./about.html">About</a><a href="./privacy.html">Privacy policy</a></footer>
+  </body>
+</html>

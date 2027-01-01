@@ -5,13 +5,13 @@
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="theme-color" content="#dcf3b6" />
-    <meta name="description" content="Calm browser games for phone and computer. Nothing to install and no account." />
+    <meta name="description" content="Calm browser games for phone and computer: cut fruit in Slice, wash muddy rugs in Rinse. Nothing to install and no account." />
     <title>Lullcade: calm games to play in your browser</title>
     <link rel="preload" href="./assets/bagel-fat-one-kWt3xej3.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="./assets/figtree-BotCrtXF.woff2" as="font" type="font/woff2" crossorigin />
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7753611852268114"
          crossorigin="anonymous"></script>
-    <link rel="stylesheet" crossorigin href="./assets/page-ZNRYK1LD.css">
+    <link rel="stylesheet" crossorigin href="./assets/page-L6X7FVJc.css">
   </head>
   <body>
     <header class="bar">
@@ -24,8 +24,6 @@
         <div><h2>Slice</h2><p>Cut an orange, a kiwi, a watermelon and a dragon fruit into slices as thick or as thin as you like. Every cut ends with one soft wooden knock.</p><a class="play" href="./slice.html">Play now</a></div>
         <div class="clip"><video src="./games/slice.mp4" poster="./games/still-melon.webp" muted loop playsinline preload="none" aria-label="A knife cutting a watermelon into slices on a walnut board"></video>
           <button type="button" aria-pressed="true" aria-label="Play the preview"><svg viewBox="0 0 20 20" aria-hidden="true"><path class="go" d="M5 2v16l13-8z" /><path class="pause" d="M4 2h4v16H4zm8 0h4v16h-4z" /></svg></button></div>
-        <script>{ const v = document.querySelector('.clip video'), b = v.nextElementSibling, show = () => { b.setAttribute('aria-pressed', v.paused); b.setAttribute('aria-label', v.paused ? 'Play the preview' : 'Pause the preview') }
-          v.onplay = v.onpause = show; b.onclick = () => v.paused ? v.play() : v.pause(); if (!matchMedia('(prefers-reduced-motion: reduce)').matches) { const still = new Image; still.onload = still.onerror = () => v.play().catch(() => {}); still.src = v.poster } }</script>
       </section>
       <h2>Pick a fruit and start cutting</h2>
       <div class="fruits">
@@ -34,17 +32,27 @@
         <a href="./slice.html#melon" style="--tint: var(--melon)">Watermelon<img src="./games/melon.webp" alt="" width="560" height="560" loading="lazy" /></a>
         <a href="./slice.html#dragon" style="--tint: var(--pink)">Dragon fruit<img src="./games/dragon.webp" alt="" width="560" height="560" loading="lazy" /></a>
       </div>
-      
+      <section class="feature flip" style="--tint: #7ccbff">
+        <div><h2>Rinse</h2><p>Four good rugs, buried in mud. Hose them down, scrub up a thick foam, then pull it all away and watch the colours come back.</p><a class="play" href="./rinse.html">Play now</a></div>
+        <div class="clip"><video src="./games/rinse.mp4" poster="./games/rinse.webp" muted loop playsinline preload="none" aria-label="A muddy rug being hosed, scrubbed and squeegeed clean"></video>
+          <button type="button" aria-pressed="true" aria-label="Play the preview"><svg viewBox="0 0 20 20" aria-hidden="true"><path class="go" d="M5 2v16l13-8z" /><path class="pause" d="M4 2h4v16H4zm8 0h4v16h-4z" /></svg></button></div>
+      </section><script>for (const v of document.querySelectorAll('.clip video')) { const b = v.nextElementSibling, show = () => { b.setAttribute('aria-pressed', v.paused); b.setAttribute('aria-label', v.paused ? 'Play the preview' : 'Pause the preview') }
+        let auto = !matchMedia('(prefers-reduced-motion: reduce)').matches, seen = false
+        v.onplay = v.onpause = show; b.onclick = () => { auto = v.paused; v.paused ? v.play() : v.pause() }
+        const go = () => { if (seen && auto) v.play().catch(() => {}) }, still = new Image; new IntersectionObserver(([e]) => { seen = e.isIntersecting; if (!seen) v.pause(); else if (still.complete) go() }, { threshold: .15 }).observe(v); still.onload = still.onerror = go; still.src = v.poster }</script>
       <h2>Good reads</h2>
       <div class="reads">
         <a href="./guide.html"><div class="pic"><img src="./games/still-dragon.webp" alt="" width="1280" height="720" loading="lazy" /></div>
           <div><h3>Cutting the four fruits for real</h3>
           <p>An orange rolls, a kiwi squashes and a watermelon needs a flat side before you go near it with a long knife. How to choose, wash and slice all four in your own kitchen.</p></div></a>
+        <a href="./rug-guide.html"><div class="pic"><img src="./games/rinse.webp" alt="" width="1280" height="720" loading="lazy" /></div>
+          <div><h3>Washing a real rug outdoors</h3>
+          <p>Some rugs love a hose and some are ruined by it. How to tell which one you have, test its colours, and get it properly dry.</p></div></a>
         <a href="./making-of.html"><div class="pic"><img src="./games/slice.jpg" alt="" width="1265" height="720" loading="lazy" /></div>
           <div><h3>How Slice was made</h3>
           <p>Why the fruit is lumpy on purpose, what happens in the moment you press, and why the knock of the knife is arranged before the blade has landed.</p></div></a>
       </div>
     </main>
-    <footer><a href="./">All games</a><a href="./guide.html">Fruit cutting guide</a><a href="./making-of.html">How Slice was made</a><a href="./about.html">About</a><a href="./privacy.html">Privacy policy</a></footer>
+    <footer><a href="./">All games</a><a href="./guide.html">Fruit cutting guide</a><a href="./rug-guide.html">Rug washing guide</a><a href="./making-of.html">How Slice was made</a><a href="./about.html">About</a><a href="./privacy.html">Privacy policy</a></footer>
   </body>
 </html>
