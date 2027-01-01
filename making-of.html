@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#dcf3b6" />
+    <meta name="description" content="How the Slice browser game paints its fruit, cuts it in 3D and keeps the knife sound in time." />
+    <title>How Slice was made: painted fruit, real cuts and one wooden knock</title>
+    <link rel="preload" href="./assets/bagel-fat-one-kWt3xej3.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./assets/figtree-BotCrtXF.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" crossorigin href="./assets/page-ZNRYK1LD.css">
+  </head>
+  <body>
+    <header class="bar">
+      <a class="brand" href="./">Lullcade</a>
+      <nav aria-label="Site"><a href="./">Games</a><a href="./about.html">About</a><a href="./privacy.html">Privacy</a></nav>
+    </header>
+    <main class="page">
+      <h1>How Slice was made</h1>
+      <p>Slice began as an animated fruit cutting video. The game keeps the same board, knife and fruit, but a video only has to look right from one angle, at one speed, with every cut planned. Here the cuts are yours, so the fruit, the movement and the sound all have to cope with whatever you do.</p>
+
+      <img class="wide" src="./games/still-melon.webp" alt="Watermelon slices fanned out on a walnut board under a long knife" width="1280" height="720" />
+      <h2>Fruit that is lumpy on purpose</h2>
+      <p>A perfect ball looks like plastic. Each fruit starts as a smooth rounded shape with its own length and width, and then three gentle waves are added around the skin. They change the surface by only about one or two parts in a hundred. You would not notice them if you were told to look, but without them the fruit looks wrong.</p>
+      <p>The skins and cut faces are not photographs. The game paints them on your own device while it loads, which is what the filling button on the first screen is showing. The work is shared between several background tasks, so the page stays responsive. Every fruit gets four different cut faces, and the game never shows the same face on both sides of a slice.</p>
+
+      <h2>What happens when you cut</h2>
+      <p>There is no stock animation of a slice falling off. When you press, the game works out where the blade will go in and builds two new solid pieces, the slice and what is left of the fruit, each closed with a painted face. Both are ready before the blade arrives, so there is no stutter at the moment of contact.</p>
+      <p>The slice then tips forward and settles against the ones before it. Earlier slices shuffle along to make room, and each lands with a slightly different twist, because a perfectly regular fan looks mechanical. A few drops of juice fly out and flatten where they land. When only a short end is left, it rolls back onto its rounded side.</p>
+
+      <h2>One knock, exactly on time</h2>
+      <p>Sound is most of the point of a game like this, and it was the part with the most rules. There is no slicing noise, only the knock of the knife reaching the wood. If it comes even slightly early or late, the cut stops feeling real.</p>
+      <p>The trick is that the sound is arranged before it is needed. A quick cut takes around a fifth of a second. As the knife starts to fall, the game already knows when it will land, so it books the knock for that moment and allows for the delay that your browser reports for its speakers. Wireless headphones can add a delay that the browser does not know about, so wired ones or built-in speakers are the better choice.</p>
+      <p>The knocks come from a recording of a real board, split into fifteen separate cuts. They are shuffled like a deck of cards, and each is played at a very slightly different pitch and loudness. Underneath is faint room tone, played twice at different speeds so that you never hear it repeat.</p>
+
+      <h2>Light, wood and a soft background</h2>
+      <p>The wood grain and marble are worked out once by your graphics card at the start and then reused. The same is done for the soft light that reflects off the knife. After that, one finishing step blurs the distance, as a camera lens would, and gently darkens the corners.</p>
+      <p>That early work caused our most puzzling fault. When a computer went to sleep, its graphics card could forget the wood, marble and light, and the player came back to an empty board. The game now notices and paints them again.</p>
+
+      <h2>Choices we made</h2>
+      <ul>
+        <li><strong>No score or timer.</strong> The only thing counted is how even your slices were, and only after the fruit is finished.</li>
+        <li><strong>A slow cut.</strong> Hold and pull down, and the blade follows your hand through the fruit. Push back up and it lifts off without cutting.</li>
+        <li><strong>A line on the skin.</strong> Judging depth on a flat screen is hard, so a thin line shows where the blade will go in.</li>
+        <li><strong>Sharpness comes second to smoothness.</strong> On a slower device the game lowers its sharpness before it lets the movement become jerky.</li>
+      </ul>
+      <p><a href="./slice.html">Try it for yourself</a>, or read <a href="./guide.html">how to cut the same four fruits in a real kitchen</a>.</p>
+    </main>
+    <footer><a href="./">All games</a><a href="./guide.html">Fruit cutting guide</a><a href="./making-of.html">How Slice was made</a><a href="./about.html">About</a><a href="./privacy.html">Privacy policy</a></footer>
+  </body>
+</html>
