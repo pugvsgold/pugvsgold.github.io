@@ -11,8 +11,8 @@
     <link rel="preload" href="./assets/figtree-BotCrtXF.woff2" as="font" type="font/woff2" crossorigin />
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7753611852268114"
          crossorigin="anonymous"></script>
-    <script type="module" crossorigin src="./assets/slice-BKOZs-_o.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/slice-1Lj2MV7W.css">
+    <script type="module" crossorigin src="./assets/slice-DHwbUc4G.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/slice-BvpH0C67.css">
     <link rel="stylesheet" crossorigin href="./assets/page-ZNRYK1LD.css">
   </head>
   <body>
@@ -31,10 +31,17 @@
       <p id="result" role="status"></p>
     </div>
     <section id="intro">
+      <img src="./games/still-melon.webp" alt="" width="1280" height="720" fetchpriority="high" />
       <h1>Slice</h1>
       <p>Four fruits, one knife, no hurry.</p>
-      <button id="start" type="button" disabled><span>Setting the board</span></button>
+      <button id="start" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15L19.5 12z" /></svg>Play</button>
     </section>
+    <section id="loading" role="status" hidden>
+      <img src="./games/orange.webp" alt="" width="560" height="560" />
+      <p>Getting the fruit ready</p>
+      <i></i>
+    </section>
+    <script>{ const s = document.querySelector('#start'); s.onclick = () => { window.playPressed = true; document.querySelector('#loading').hidden = false; document.querySelector('#intro').classList.add('gone'); dispatchEvent(new Event('play')) } }</script>
     <button id="full" type="button" aria-pressed="false" aria-label="Play in full screen" title="Full screen">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path class="off" d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5" /><path class="on" d="M9 4v5H4M20 9h-5V4M15 20v-5h5M4 15h5v5" /></svg>
     </button>

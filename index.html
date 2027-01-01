@@ -22,10 +22,10 @@
       <h1>Calm games. No rush, no score.</h1>
       <section class="feature" style="--tint: #ff8a1f">
         <div><h2>Slice</h2><p>Cut an orange, a kiwi, a watermelon and a dragon fruit into slices as thick or as thin as you like. Every cut ends with one soft wooden knock.</p><a class="play" href="./slice.html">Play now</a></div>
-        <div class="clip"><video src="./games/slice.mp4" poster="./games/still-melon.webp" muted loop playsinline aria-label="A knife cutting a watermelon into slices on a walnut board"></video>
+        <div class="clip"><video src="./games/slice.mp4" poster="./games/still-melon.webp" muted loop playsinline preload="none" aria-label="A knife cutting a watermelon into slices on a walnut board"></video>
           <button type="button" aria-pressed="true" aria-label="Play the preview"><svg viewBox="0 0 20 20" aria-hidden="true"><path class="go" d="M5 2v16l13-8z" /><path class="pause" d="M4 2h4v16H4zm8 0h4v16h-4z" /></svg></button></div>
         <script>{ const v = document.querySelector('.clip video'), b = v.nextElementSibling, show = () => { b.setAttribute('aria-pressed', v.paused); b.setAttribute('aria-label', v.paused ? 'Play the preview' : 'Pause the preview') }
-          v.onplay = v.onpause = show; b.onclick = () => v.paused ? v.play() : v.pause(); if (!matchMedia('(prefers-reduced-motion: reduce)').matches) v.play().catch(() => {}) }</script>
+          v.onplay = v.onpause = show; b.onclick = () => v.paused ? v.play() : v.pause(); if (!matchMedia('(prefers-reduced-motion: reduce)').matches) { const still = new Image; still.onload = still.onerror = () => v.play().catch(() => {}); still.src = v.poster } }</script>
       </section>
       <h2>Pick a fruit and start cutting</h2>
       <div class="fruits">
